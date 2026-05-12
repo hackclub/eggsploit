@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eggsploit - A PullQuest</title>
+  <meta name="description" content="Eggsploit is a PullQuests scavenger hunt. Club leaders hide bugs and easter eggs in websites. Members hunt them down and submit PRs.">
+  <meta property="og:title" content="Eggsploit - Find the Eggs. Ship the Fix.">
+  <meta property="og:description" content="A scavenger hunt for code. Find what's wrong. Fix it. Ship the PR.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="/assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<div class="glitchbar"></div>
+
+<nav class="nav" id="menubar">
+  <a class="navbrand" href="#top">
+    <img class="eggiconlol" src="/assets/logo.png" alt="Eggsploit logo" style="width:60px; height:60px;">
+    <span class="title">Eggsploit</span>
+  </a>
+
+  <button class="menutoggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navlinks">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="navlinks" id="navlinks">
+    <li class="navdropdown">
+      <a href="#" class="navdropdowntoggle">How It Works</a>
+      <ul class="dropdownmenu" id="howdropdown">
+        <li><a href="#how">Clubs</a></li>
+        <li><a href="#howi">Individuals</a></li>
+      </ul>
+    </li>
+    <li><a href="/gallery">Gallery</a></li>
+    <li><a href="#examples">Examples</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="https://hackclub.com/slack" target="_blank" rel="noopener noreferrer" class="navcta">Join Slack</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <div class="heroleft">
+    <p class="eyebrow">Hack Club · PullQuests</p>
+    <h1 style="font-weight: 900; letter-spacing: -0.03em">
+      <span class="glitchtext" data-text="Find the Eggs.">Find the Eggs.</span><br>
+      <span class="heroaccent">Ship the Fix.</span>
+    </h1>
+    <p class="herolead">
+      For clubs:
+      Club leader builds a website with hidden bugs and easter eggs on purpose.
+      Your job? Clone the leaders website, Find them. Fix them. Deploy website. Make a PR. and your club gets upto $50
+      <br>
+      For individuals:
+      Make a website with intentional bugs and easter eggs, put the list in your README, submit and get grant for food/vercel credits,etc.
+    </p>
+    <div class="btnrow">
+      <a href="#how" class="btn btnprimary">How It Works</a>
+      <a href="https://hackclub.enterprise.slack.com/archives/C0ALHGAASLV" target="_blank" class="btn btnoutline">Join #pull-quests</a>
+    </div>
+    <p style="font-size:13px; color:#555; margin-top:14px">Part of the PullQuests program.</p>
+  </div>
+  <div class="heroright" aria-hidden="true">
+    <div class="terminalbox">
+      <div class="terminalbar">
+        <span class="dot" style="background:#ec3750"></span>
+        <span class="dot" style="background:#ff8c37"></span>
+        <span class="dot" style="background:#33d6a6"></span>
+        <span class="termlabel">eggsploit v1.0</span>
+      </div>
+      <pre class="terminalbody"><code><span class="tdim">$</span> <span class="tcmd">eggsploit scan</span> --deep
+<span class="tdim">[</span><span class="twarn">!</span><span class="tdim">]</span> scanning for hidden easter eggs and bugs...
+<span class="tdim">[</span><span class="tok">+</span><span class="tdim">]</span> egg_01: <span class="tstr">broken_button</span>
+<span class="tdim">[</span><span class="tok">+</span><span class="tdim">]</span> egg_02: <span class="tstr">css_conflict</span>
+<span class="tdim">[</span><span class="tok">+</span><span class="tdim">]</span> egg_03: <span class="tstr">hidden_in_console</span>
+<span class="tdim">[</span><span class="twarn">?</span><span class="tdim">]</span> egg_04: <span class="tstr">???</span>
+<span class="tdim">$</span> <span class="tblink">_</span></code></pre>
+    </div>
+  </div>
+</header>
+
+<div class="scanline" style="margin-top:-2px"></div>
+
+<main>
+  <section class="section" id="how">
+    <div class="sectioninner">
+      <div class="sectionlabel">How It Works (Clubs)</div>
+      <div class="steps">
+        <div class="stepcard">
+          <div class="stepid">01</div>
+          <h3>Leader Builds</h3>
+          <p>Club leader creates a website and hides bugs, easter eggs, and intentionally broken things inside it. CSS conflicts, wrong links, console messages, hidden elements. Whatever they want. They make a folder 'submissions' where members submit their work.</p>
+          <div class="stepnum">01</div>
+        </div>
+        <div class="stepcard">
+          <div class="stepid">02</div>
+          <h3>Members Hunt</h3>
+          <p>Club members open the site made by the team leader or other site assigned to them and start exploring. Click everything. Inspect the source. Check the console. Find whatever is wrong or hidden. Then fork the website and start fixing!</p>
+          <div class="stepnum">02</div>
+        </div>
+        <div class="stepcard">
+          <div class="stepid">03</div>
+          <h3>Submit PRs</h3>
+          <p>Once you're done fixing, deploy the website and submit a PR to the original repository's submission folder with yourname.md. For clubs, the website and PR have to be checked and merged by your club leader before submitting this form. Your name.md file must include the fixes made and the easter eggs found in the website, plus your deployed website link.</p>
+          <div class="stepnum">03</div>
+        </div>
+        <div class="stepcard">
+          <div class="stepid">04</div>
+          <h3>Get Rewarded</h3>
+          <p>The club leader checks your website and merges your PR. We review it and give grants based on each submission. Clubs can receive food, tools, or transport grants. The club leader, can receive Vercel credits, domain credits, and more.</p>
+          <div class="stepnum" style="color: rgba(236,55,80,0.06)">04</div>
+        </div>
+        <div class="stepcard stepgrantcard">
+          <div class="stepid">GRANTS</div>
+          <h3>Grant System</h3>
+          <div class="grantinfo">
+            <p><strong>How much can you get?</strong></p>
+            <ul>
+              <li>3 easter eggs, 5 bugs, 1+ hour = $5</li>
+              <li>6 easter eggs, 10 bugs, 2+ hours = $10</li>
+              <li>Clubs can earn up to $50 for food, tools,etc.</li>
+              <li>Club leaders can get up to $15 for Vercel/domain credits(seperate)</li>
+            </ul>
+            <p style="margin-top: 14px;"><strong>What's available?</strong></p>
+            <ul>
+              <li>Clubs: Food or tools grants</li>
+              <li>Leaders: Vercel credits, domain credits, food grants</li>
+              <li>Other requests subject to approval</li>
+            </ul>
+          </div>
+          <div class="stepnum" style="color: rgba(236,55,80,0.06)">$</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="scanline"></div>
+
+<main>
+  <section class="section" id="howi">
+    <div class="sectioninner">
+      <div class="sectionlabel">How It Works (Individuals)</div>
+      <div class="steps">
+        <div class="stepcard">
+          <div class="stepid">01</div>
+          <h3>You Build</h3>
+          <p>You create a website and make small bugs, easter eggs, and intentionally broken things inside it. CSS conflicts, wrong links, console messages, hidden elements. Whatever you want.</p>
+          <div class="stepnum">01</div>
+        </div>
+        <div class="stepcard">
+          <div class="stepid">02</div>
+          <h3>Readme.md file</h3>
+          <p>You create a README.md file that clearly describes the website and lists the hidden bugs, easter eggs, and broken features. Make sure you also make a fixed version of the website.</p>
+          <div class="stepnum">02</div>
+        </div>
+        <div class="stepcard">
+          <div class="stepid">03</div>
+          <h3>Submit form</h3>
+          <p>Once you're done making a website, deploy it and submit the form with your deployed website link, the bugs, the fixes, and the easter eggs you kept.</p>
+          <div class="stepnum">03</div>
+        </div>
+        <div class="stepcard">
+          <div class="stepid">04</div>
+          <h3>Get Rewarded</h3>
+          <p>We will review your submission and give you a grant based on how many bugs and easter eggs you implemented, plus time spent. Individuals can receive Vercel credits, domain credits, food grants, and more.</p>
+          <div class="stepnum" style="color: rgba(236,55,80,0.06)">04</div>
+        </div>
+        <div class="stepcard stepgrantcard">
+          <div class="stepid">GRANTS</div>
+          <h3>Grant System & Bonus</h3>
+          <div class="grantinfo">
+            <p><strong>How much can you get?</strong></p>
+            <ul>
+              <li>3 easter eggs, 5 bugs, 1+ hour = $5</li>
+              <li>6 easter eggs, 10 bugs, 2+ hours = $10</li>
+              <li>Individuals can get up to $15 for rewards</li>
+            </ul>
+            <p style="margin-top: 14px;"><strong>Bonus: Club Usage Grants</strong></p>
+            <ul>
+              <li>Make detailed, polished websites!</li>
+              <li>Earn $1-2 extra every time a club uses your site</li>
+              <li>Your site might be featured in our gallery</li>
+              <li>Help clubs use your site while getting paid more</li>
+            </ul>
+          </div>
+          <div class="stepnum" style="color: rgba(236,55,80,0.06)">$</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="scanline"></div>
+
+  <section class="sectionalt" id="gallery">
+    <div class="sectioninner">
+      <div class="sectionlabel">Featured Websites</div>
+      <p class="desctext">Check out awesome websites built by our community. From clubs and individuals - featuring their best easter eggs and bugs!</p>
+      <a href="gallery.html" class="btn btnprimary" style="margin-top: 20px;">View Gallery</a>
+    </div>
+  </section>
+
+
+  <div class="scanline"></div>
+
+  <section class="sectionalt" id="examples">
+    <div class="sectioninner">
+      <div class="sectionlabel">Examples</div>
+      <p class="desctext">This part is for the leaders and individual submissions, You build the site, hide the eggs. Here are some ideas for what to plant...</p>
+
+      <div class="ideasgrid">
+        <div class="ideacard">
+          <span class="ideatag">CSS</span>
+          <div class="ideatitle">Conflicting styles</div>
+          <p>Two rules that fight each other. Maybe a z-index that blocks clicks, or a color that only breaks at certain widths.</p>
+        </div>
+        <div class="ideacard">
+          <span class="ideatag">HTML</span>
+          <div class="ideatitle">Hidden elements</div>
+          <p>A div with display:none that contains a secret message. Or a data attribute with a flag. Or a comment with a clue.</p>
+        </div>
+        <div class="ideacard">
+          <span class="ideatag" style="background:#33d6a6">JS</span>
+          <div class="ideatitle">Console secrets</div>
+          <p>Log something to the console that only shows up when someone actually opens DevTools. Classic.</p>
+        </div>
+        <div class="ideacard">
+          <span class="ideatag" style="background:#ff8c37">UX</span>
+          <div class="ideatitle">Broken interactions</div>
+          <p>A button that does the wrong thing. A form that submits to nowhere. A link that looks right but goes somewhere unexpected.</p>
+        </div>
+        <div class="ideacard">
+          <span class="ideatag" style="background:#5bc0de">A11Y</span>
+          <div class="ideatitle">Accessibility gaps</div>
+          <p>Missing alt text, no keyboard navigation, bad contrast. Real bugs that members can learn to fix properly.</p>
+        </div>
+        <div class="ideacard">
+          <span class="ideatag" style="background:#ff8c37">FUN</span>
+          <div class="ideatitle">Rickroll button</div>
+          <p>A button that looks innocent but redirects to a rickroll video. Classic rickroll easter egg that's both fun and tricky to find.</p>
+        </div>
+        <div class="ideacard">
+          <span class="ideatag" style="background:#33d6a6">AUDIO</span>
+          <div class="ideatitle">Sounds</div>
+          <p>Add audio hints, achievement sounds, or funny messages when they do something in the site.</p>
+        </div>
+        <div class="ideacard">
+          <span class="ideatag" style="background:#8b4dd6">EASTER EGG</span>
+          <div class="ideatitle">Konami code</div>
+          <p>Trigger something cool with the Konami code (↑ ↑ ↓ ↓ ← → ← → B A).</p>
+        </div>
+        <div class="ideacard">
+          <span class="ideatag" style="background:#f39c12">TRICK</span>
+          <div class="ideatitle">Click me repeatedly</div>
+          <p>A button that does something special after clicking it 5, 10, or 20 times. Users have to figure out the magic number.</p>
+        </div>
+        <div class="ideacard">
+          <span class="ideatag">ANY</span>
+          <div class="ideatitle">Other</div>
+          <p>These are just a few stuff that might be there. The weirder the website, the better and fun.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="scanline"></div>
+
+  <section class="sectionalt" id="faq">
+    <div class="sectioninner">
+      <div class="sectionlabel">Frequently Asked Questions</div>
+      <div class="notes">
+        <div class="notecard">
+          <h3>What even is this?</h3>
+          <p>A scavenger hunt for code. Club leaders build websites with intentional bugs and hidden stuff. Club members find and fix them. Individual participants can also create their own websites and submit them.</p>
+        </div>
+        <div class="notecard">
+          <h3>Do I need to know how to code?</h3>
+          <p>A little bit helps. But if you can right-click and hit "Inspect," you can start finding stuff. You will learn the rest along the way. For individual participants, a basic knowledge of HTML, CSS, and JS is helpful for making the website.</p>
+        </div>
+        <div class="notecard">
+          <h3>What counts as a "find"?</h3>
+          <p>Bugs, broken features, accessibility issues, hidden content, console messages, data attributes with flags. If it's wrong or hidden, it counts.</p>
+        </div>
+        <div class="notecard">
+          <h3>What do clubs need to submit?</h3>
+          <p>For clubs, submit PR(name.md with details and website link). The website and PR have to be checked and merged by your club leader before submitting this form. Your name.md file must include the fixes made and the easter eggs found in the website.</p>
+        </div>
+        <div class="notecard">
+          <h3>What do individuals need to submit?</h3>
+          <p>For individual submissions, the website must be fully made and brand new. It should contain at least 3 easter eggs, 5 bugs, and 1 hour spent. The list of bugs and easter eggs should be clearly listed in your README.md, and you must also have a fixed version of the site. Please note that your submission can be used by clubs, you will get additional grant if used so make sure your websites are high quality and fun!</p>
+        </div>
+        <div class="notecard" style="border-color: rgba(236,55,80,0.25)">
+          <h3>What's the reward?</h3>
+          <p>Merged PRs earn grants through PullQuests. It's a YSWS (You Ship, We Send) program by Hack Club. </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="glitchbar"></div>
+
+<div class="eggnoticeoverlay" id="eggnoticeoverlay">
+  <div class="eggnoticebox">
+    <div class="eggnoticehead">
+      <h2>Easter Eggs found!</h2>
+      <button class="eggnoticeclose" id="eggnoticeclose" type="button" aria-label="Close notice">✕</button>
+    </div>
+    <div class="eggnoticebody">
+      <p>There are a few hidden easter eggs on this website.</p>
+      <p>Reveal hints one at a time or do it later by clicking on egg emoji at navbar.</p>
+      <div class="eggnoticebtnrow">
+        <button class="btn btnprimary" id="eggrevealbtn">Reveal</button>
+        <button class="btn btnoutline" id="egglaterbtn">Later</button>
+      </div>
+      <div class="egghints" id="egghints" style="display: none; margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(236,55,80,0.2);">
+        <p><strong>Here's what to look for:</strong></p>
+        <ul style="margin-left: 20px; margin-top: 10px; color: #8492a6; font-size: 14px;">
+          <li class="egghintsitem" style="opacity: 0; transition: opacity .3s;">Open the browser console to see the logs</li>
+          <li class="egghintsitem" style="opacity: 0; transition: opacity .3s;">Click the egg logo repeatedly (5 times)</li>
+          <li class="egghintsitem" style="opacity: 0; transition: opacity .3s;">Try the Konami code (↑ ↑ ↓ ↓ ← → ← → B A)</li>
+          <li class="egghintsitem" style="opacity: 0; transition: opacity .3s;">Inspect the footer for hidden elements (chicken emoji lol)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer id="footer">
+  <div class="footinner">
+    <span>Eggsploit - a <a href="https://pullquests.hackclub.com" target="_blank">PullQuests</a> program by <a href="https://hackclub.com" target="_blank">Hack Club</a></span>
+    <span>
+      <a href="https://github.com/hackclub" target="_blank">GitHub</a> ·
+      <a href="https://hackclub.com/slack" target="_blank">Slack</a> ·
+      <a href="https://hackclub.com" target="_blank">hackclub.com</a>
+    </span>
+    <span class="chickenegg" title="bawk?">🐔</span>
+  </div>
+</footer>
+
+<div class="chickenoverlay" id="chickenoverlay">
+  <img src="/assets/chicken-on-tree.jpg" alt="chicken on a tree">
+</div>
+
+<script type="module" src="/main.js"></script>
+
+</body>
+</html>
